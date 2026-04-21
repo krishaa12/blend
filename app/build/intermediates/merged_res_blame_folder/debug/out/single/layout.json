@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/fragment_create_post.xml",
+        "source": "com.example.blend.app-main-58:/layout/fragment_create_post.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/activity_main.xml",
+        "source": "com.example.blend.app-main-58:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/activity_splash.xml",
+        "source": "com.example.blend.app-main-58:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/fragment_my_profile.xml",
+        "source": "com.example.blend.app-main-58:/layout/fragment_my_profile.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/item_track_result.xml",
+        "source": "com.example.blend.app-main-58:/layout/item_track_result.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/fragment_signup.xml",
+        "source": "com.example.blend.app-main-58:/layout/fragment_signup.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/item_user_card.xml",
+        "source": "com.example.blend.app-main-58:/layout/item_user_card.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/item_post.xml",
+        "source": "com.example.blend.app-main-58:/layout/item_post.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/fragment_login.xml",
+        "source": "com.example.blend.app-main-58:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/fragment_feed.xml",
+        "source": "com.example.blend.app-main-58:/layout/fragment_feed.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/fragment_settings.xml",
+        "source": "com.example.blend.app-main-58:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/fragment_post_detail.xml",
+        "source": "com.example.blend.app-main-58:/layout/fragment_post_detail.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/fragment_other_profile.xml",
+        "source": "com.example.blend.app-main-58:/layout/fragment_other_profile.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/item_comment.xml",
+        "source": "com.example.blend.app-main-58:/layout/item_comment.xml"
+    },
+    {
+        "merged": "com.example.blend.app-mergeDebugResources-55:/layout/fragment_explore.xml",
+        "source": "com.example.blend.app-main-58:/layout/fragment_explore.xml"
+    }
+]

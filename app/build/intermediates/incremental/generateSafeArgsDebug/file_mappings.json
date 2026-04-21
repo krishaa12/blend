@@ -1,0 +1,1 @@
+[{"navFile":"src\\main\\res\\navigation\\nav_graph.xml","javaFiles":["com.example.blend.ui.feed.FeedFragmentDirections","com.example.blend.ui.explore.ExploreFragmentDirections","com.example.blend.ui.profile.OtherProfileFragmentArgs","com.example.blend.ui.detail.PostDetailFragmentArgs"]}]

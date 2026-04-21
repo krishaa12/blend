@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment android:id="@+id/loginFragment" android:name="com.example.blend.ui.auth.LoginFragment" android:label="Login"/>
+    <fragment android:id="@+id/signupFragment" android:name="com.example.blend.ui.auth.SignUpFragment" android:label="Signup"/>
+    <fragment android:id="@+id/feedFragment" android:name="com.example.blend.ui.feed.FeedFragment" android:label="Feed">
+        <action android:id="@+id/actionFeedToPostDetail" app:destination="@id/postDetailFragment" />
+    </fragment>
+    <fragment android:id="@+id/exploreFragment" android:name="com.example.blend.ui.explore.ExploreFragment" android:label="Explore">
+        <action android:id="@+id/actionExploreToOtherProfile" app:destination="@id/otherProfileFragment" />
+    </fragment>
+    <fragment android:id="@+id/createPostFragment" android:name="com.example.blend.ui.create.CreatePostFragment" android:label="Create"/>
+    <fragment android:id="@+id/myProfileFragment" android:name="com.example.blend.ui.profile.MyProfileFragment" android:label="My Profile"/>
+    <fragment android:id="@+id/otherProfileFragment" android:name="com.example.blend.ui.profile.OtherProfileFragment" android:label="Other Profile">
+        <argument android:name="targetUserId" app:argType="string"/>
+    </fragment>
+    <fragment android:id="@+id/postDetailFragment" android:name="com.example.blend.ui.detail.PostDetailFragment" android:label="Post Detail">
+        <argument android:name="postId" app:argType="string"/>
+    </fragment>
+    <fragment android:id="@+id/settingsFragment" android:name="com.example.blend.ui.settings.SettingsFragment" android:label="Settings"/>
+</navigation>

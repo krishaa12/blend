@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#121212</color>
+    <color name="divider">#2D2D2D</color>
+    <color name="error">#EF4444</color>
+    <color name="primary">#7C3AED</color>
+    <color name="secondary">#EC4899</color>
+    <color name="success">#22C55E</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="surface_variant">#2A2A2A</color>
+    <color name="text_disabled">#4B5563</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <string name="app_name">Blend</string>
+    <string name="gcm_defaultSenderId" translatable="false">666285063087</string>
+    <string name="google_api_key" translatable="false">AIzaSyC-7xScatAS4difVYSCUfzqAsxIpyLyAC0</string>
+    <string name="google_app_id" translatable="false">1:666285063087:android:d18947de35c8da2b71cd5a</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyC-7xScatAS4difVYSCUfzqAsxIpyLyAC0</string>
+    <string name="google_storage_bucket" translatable="false">blendspotify.firebasestorage.app</string>
+    <string name="project_id" translatable="false">blendspotify</string>
+    <style name="Theme.Blend" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="android:statusBarColor">@color/bg_primary</item>
+        <item name="android:navigationBarColor">@color/bg_primary</item>
+    </style>
+</resources>
